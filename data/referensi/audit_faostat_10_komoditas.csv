@@ -1,0 +1,31 @@
+﻿commodity_lite,Item,Element,Unit,jumlah_baris,jumlah_nilai_tersedia,nilai_min,nilai_max
+Cloves,"Cloves (whole stems), raw",Area harvested,ha,1,1,576195.0,576195.0
+Cloves,"Cloves (whole stems), raw",Production,t,1,1,147953.0,147953.0
+Cloves,"Cloves (whole stems), raw",Yield,kg/ha,1,1,256.8,256.8
+Cocoa,Cocoa beans,Area harvested,ha,1,1,1386749.0,1386749.0
+Cocoa,Cocoa beans,Production,t,1,1,632702.0,632702.0
+Cocoa,Cocoa beans,Yield,kg/ha,1,1,456.2,456.2
+Coffee,"Coffee, green",Area harvested,ha,1,1,1269354.0,1269354.0
+Coffee,"Coffee, green",Production,t,1,1,807578.0,807578.0
+Coffee,"Coffee, green",Yield,kg/ha,1,1,636.2,636.2
+Mango/mangosteen,"Mangoes, guavas and mangosteens",Area harvested,ha,1,1,289744.0,289744.0
+Mango/mangosteen,"Mangoes, guavas and mangosteens",Production,t,1,1,4136617.06,4136617.06
+Mango/mangosteen,"Mangoes, guavas and mangosteens",Yield,kg/ha,1,1,14276.8,14276.8
+Natural rubber,Natural rubber in primary forms,Area harvested,ha,1,1,3149277.0,3149277.0
+Natural rubber,Natural rubber in primary forms,Production,t,1,1,2262088.0,2262088.0
+Natural rubber,Natural rubber in primary forms,Yield,kg/ha,1,1,718.3,718.3
+Palm oil,Oil palm fruit,Area harvested,ha,1,1,14320000.0,14320000.0
+Palm oil,Oil palm fruit,Production,t,1,1,243000000.0,243000000.0
+Palm oil,Oil palm fruit,Yield,kg/ha,1,1,16969.3,16969.3
+Pepper,"Pepper (Piper spp.), raw",Area harvested,ha,1,1,163629.0,163629.0
+Pepper,"Pepper (Piper spp.), raw",Production,t,1,1,62625.0,62625.0
+Pepper,"Pepper (Piper spp.), raw",Yield,kg/ha,1,1,382.7,382.7
+Rice,Rice,Area harvested,ha,1,1,10046135.0,10046135.0
+Rice,Rice,Production,t,1,1,53142727.0,53142727.0
+Rice,Rice,Yield,kg/ha,1,1,5289.9,5289.9
+Tea,Tea leaves,Area harvested,ha,1,1,103605.0,103605.0
+Tea,Tea leaves,Production,t,1,1,658000.0,658000.0
+Tea,Tea leaves,Yield,kg/ha,1,1,6351.0,6351.0
+Vanilla,"Vanilla, raw",Area harvested,ha,1,1,9525.0,9525.0
+Vanilla,"Vanilla, raw",Production,t,1,1,1526.0,1526.0
+Vanilla,"Vanilla, raw",Yield,kg/ha,1,1,160.2,160.2

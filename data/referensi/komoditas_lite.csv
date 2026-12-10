@@ -1,0 +1,29 @@
+commodity_name,hs4_parent,hs6_code,description
+Kopi,0901,090111,Coffee not roasted not decaffeinated
+Kopi,0901,090112,Coffee not roasted decaffeinated
+Kopi,0901,090121,Coffee roasted not decaffeinated
+Kopi,0901,090122,Coffee roasted decaffeinated
+Kopi,0901,090190,Coffee other
+Teh,0902,090210,Green tea in immediate packings not exceeding 3 kg
+Teh,0902,090220,Green tea in other packings
+Teh,0902,090230,Black tea in immediate packings not exceeding 3 kg
+Teh,0902,090240,Black tea in other packings
+Lada,0904,090411,Pepper of genus Piper neither crushed nor ground
+Lada,0904,090412,Pepper of genus Piper crushed or ground
+Vanili,0905,090510,Vanilla neither crushed nor ground
+Vanili,0905,090520,Vanilla crushed or ground
+Cengkeh,0907,090710,Cloves whole fruit cloves and stems
+Cengkeh,0907,090720,Cloves crushed or ground
+Kakao biji,1801,180100,Cocoa beans whole or broken raw or roasted
+Manggis mangga buah tropis,0804,080450,Guavas mangoes and mangosteens
+Karet alam,4001,400110,Natural rubber latex
+Karet alam,4001,400121,Natural rubber smoked sheets
+Karet alam,4001,400122,Natural rubber technically specified natural rubber
+Karet alam,4001,400129,Natural rubber other forms
+Karet alam,4001,400130,Balata gutta percha guayule chicle and similar natural gums
+Minyak sawit,1511,151110,Palm oil crude
+Minyak sawit,1511,151190,Palm oil other
+Beras,1006,100610,Rice in the husk paddy or rough
+Beras,1006,100620,Rice husked brown rice
+Beras,1006,100630,Rice semi milled or wholly milled
+Beras,1006,100640,Rice broken

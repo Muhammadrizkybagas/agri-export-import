@@ -1,0 +1,13 @@
+commodity_name,hs6,region_name,season_name,planting_month_start,planting_month_end,harvest_month_start,harvest_month_end,source_name,source_url,calendar_status
+Rice,100610,Indonesia (nasional),Padi Musim 1,10,12,3,4,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100610,Indonesia (nasional),Padi Musim 2,4,5,7,8,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100610,Indonesia (nasional),Padi Musim 3,8,9,11,12,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100620,Indonesia (nasional),Padi Musim 1,10,12,3,4,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100620,Indonesia (nasional),Padi Musim 2,4,5,7,8,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100620,Indonesia (nasional),Padi Musim 3,8,9,11,12,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100630,Indonesia (nasional),Padi Musim 1,10,12,3,4,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100630,Indonesia (nasional),Padi Musim 2,4,5,7,8,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100630,Indonesia (nasional),Padi Musim 3,8,9,11,12,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100640,Indonesia (nasional),Padi Musim 1,10,12,3,4,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100640,Indonesia (nasional),Padi Musim 2,4,5,7,8,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national
+Rice,100640,Indonesia (nasional),Padi Musim 3,8,9,11,12,FAO GIEWS - Indonesia Crop Calendar,https://www.fao.org/giews/countrybrief/country/IDN/pdf/IDN.pdf,verified_national

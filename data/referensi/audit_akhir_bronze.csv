@@ -1,0 +1,23 @@
+﻿pemeriksaan,nilai_aktual,target,status
+File Transaksi bersih,True,True,LULUS
+File Transaksi kotor,True,True,LULUS
+File Harga petani harian,True,True,LULUS
+Jumlah transaksi bersih,9900,9900,LULUS
+ID transaksi kosong,0,0,LULUS
+ID transaksi unik,9900,9900,LULUS
+Quantity negatif pada transaksi bersih,0,0,LULUS
+Jumlah transaksi kotor,100,100,LULUS
+Total transaksi bersih dan kotor,10000,10000,LULUS
+Jumlah harga petani harian,320616,320616,LULUS
+Jumlah tanggal harga,366,366,LULUS
+Jumlah provinsi harga,38,38,LULUS
+Jumlah komoditas harga,10,10,LULUS
+Jumlah grade harga,3,3,LULUS
+Kurs USD-IDR kosong,0,0,LULUS
+Harga negatif,0,0,LULUS
+Harga kosong komoditas tanpa referensi,131760,131760,LULUS
+Harga kosong komoditas dengan referensi,0,0,LULUS
+Duplikasi kunci harga,0,0,LULUS
+Tanggal awal,2024-01-01,2024-01-01,LULUS
+Tanggal akhir,2024-12-31,2024-12-31,LULUS
+Kolom harga petani,18,18,LULUS

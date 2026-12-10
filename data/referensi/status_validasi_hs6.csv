@@ -1,0 +1,29 @@
+hs6_code,commodity_name,export_available,import_available,status
+090111,Kopi,True,True,Ada ekspor dan impor
+090112,Kopi,True,True,Ada ekspor dan impor
+090121,Kopi,True,True,Ada ekspor dan impor
+090122,Kopi,True,True,Ada ekspor dan impor
+090190,Kopi,True,True,Ada ekspor dan impor
+090210,Teh,True,True,Ada ekspor dan impor
+090220,Teh,True,True,Ada ekspor dan impor
+090230,Teh,True,True,Ada ekspor dan impor
+090240,Teh,True,True,Ada ekspor dan impor
+090411,Lada,True,True,Ada ekspor dan impor
+090412,Lada,True,True,Ada ekspor dan impor
+090510,Vanili,True,True,Ada ekspor dan impor
+090520,Vanili,True,True,Ada ekspor dan impor
+090710,Cengkeh,True,True,Ada ekspor dan impor
+090720,Cengkeh,True,True,Ada ekspor dan impor
+180100,Kakao biji,True,True,Ada ekspor dan impor
+080450,Manggis mangga buah tropis,True,True,Ada ekspor dan impor
+400110,Karet alam,True,True,Ada ekspor dan impor
+400121,Karet alam,True,True,Ada ekspor dan impor
+400122,Karet alam,True,True,Ada ekspor dan impor
+400129,Karet alam,False,True,Hanya ada impor
+400130,Karet alam,True,True,Ada ekspor dan impor
+151110,Minyak sawit,True,True,Ada ekspor dan impor
+151190,Minyak sawit,True,True,Ada ekspor dan impor
+100610,Beras,True,True,Ada ekspor dan impor
+100620,Beras,True,True,Ada ekspor dan impor
+100630,Beras,True,True,Ada ekspor dan impor
+100640,Beras,True,True,Ada ekspor dan impor

@@ -1,0 +1,115 @@
+﻿province_name,commodity_name,commodity_detail,production_ton,harvest_area_ha,productivity_ku_per_ha,source_indicator,region_status
+Aceh,Mango/mangosteen,Mangga,32846.025,,,Produksi mangga BPS,aktif
+Aceh,Mango/mangosteen,Manggis,3709.7339999999995,,,Produksi manggis BPS,aktif
+Bali,Mango/mangosteen,Mangga,63020.827000000005,,,Produksi mangga BPS,aktif
+Bali,Mango/mangosteen,Manggis,14617.307999999999,,,Produksi manggis BPS,aktif
+Banten,Mango/mangosteen,Mangga,50008.45,,,Produksi mangga BPS,aktif
+Banten,Mango/mangosteen,Manggis,54300.06999999999,,,Produksi manggis BPS,aktif
+Bengkulu,Mango/mangosteen,Mangga,5700.469999999999,,,Produksi mangga BPS,aktif
+Bengkulu,Mango/mangosteen,Manggis,4174.59,,,Produksi manggis BPS,aktif
+DI Yogyakarta,Mango/mangosteen,Mangga,38882.661,,,Produksi mangga BPS,aktif
+DI Yogyakarta,Mango/mangosteen,Manggis,3752.8900000000003,,,Produksi manggis BPS,aktif
+DKI Jakarta,Mango/mangosteen,Mangga,6471.236,,,Produksi mangga BPS,aktif
+DKI Jakarta,Mango/mangosteen,Manggis,0.05,,,Produksi manggis BPS,aktif
+Gorontalo,Mango/mangosteen,Mangga,2950.886,,,Produksi mangga BPS,aktif
+Gorontalo,Mango/mangosteen,Manggis,23.0,,,Produksi manggis BPS,aktif
+Jambi,Mango/mangosteen,Mangga,6652.222,,,Produksi mangga BPS,aktif
+Jambi,Mango/mangosteen,Manggis,15384.289999999999,,,Produksi manggis BPS,aktif
+Jawa Barat,Mango/mangosteen,Mangga,468467.13,,,Produksi mangga BPS,aktif
+Jawa Barat,Mango/mangosteen,Manggis,100116.833,,,Produksi manggis BPS,aktif
+Jawa Tengah,Mango/mangosteen,Mangga,590207.029,,,Produksi mangga BPS,aktif
+Jawa Tengah,Mango/mangosteen,Manggis,55106.978,,,Produksi manggis BPS,aktif
+Jawa Timur,Mango/mangosteen,Mangga,1441891.511,,,Produksi mangga BPS,aktif
+Jawa Timur,Mango/mangosteen,Manggis,66375.211,,,Produksi manggis BPS,aktif
+Kalimantan Barat,Mango/mangosteen,Mangga,6082.836,,,Produksi mangga BPS,aktif
+Kalimantan Barat,Mango/mangosteen,Manggis,3865.846,,,Produksi manggis BPS,aktif
+Kalimantan Selatan,Mango/mangosteen,Mangga,3875.924,,,Produksi mangga BPS,aktif
+Kalimantan Selatan,Mango/mangosteen,Manggis,1366.866,,,Produksi manggis BPS,aktif
+Kalimantan Tengah,Mango/mangosteen,Mangga,4742.414,,,Produksi mangga BPS,aktif
+Kalimantan Tengah,Mango/mangosteen,Manggis,684.4390000000001,,,Produksi manggis BPS,aktif
+Kalimantan Timur,Mango/mangosteen,Mangga,7498.553,,,Produksi mangga BPS,aktif
+Kalimantan Timur,Mango/mangosteen,Manggis,431.871,,,Produksi manggis BPS,aktif
+Kalimantan Utara,Mango/mangosteen,Mangga,7137.668,,,Produksi mangga BPS,aktif
+Kalimantan Utara,Mango/mangosteen,Manggis,704.78,,,Produksi manggis BPS,aktif
+Kepulauan Bangka Belitung,Mango/mangosteen,Mangga,2170.787,,,Produksi mangga BPS,aktif
+Kepulauan Bangka Belitung,Mango/mangosteen,Manggis,4642.215,,,Produksi manggis BPS,aktif
+Kepulauan Riau,Mango/mangosteen,Mangga,1183.907,,,Produksi mangga BPS,aktif
+Kepulauan Riau,Mango/mangosteen,Manggis,106.99000000000001,,,Produksi manggis BPS,aktif
+Lampung,Mango/mangosteen,Mangga,36603.44,,,Produksi mangga BPS,aktif
+Lampung,Mango/mangosteen,Manggis,2978.6330000000003,,,Produksi manggis BPS,aktif
+Maluku,Mango/mangosteen,Mangga,6026.0019999999995,,,Produksi mangga BPS,aktif
+Maluku,Mango/mangosteen,Manggis,822.78,,,Produksi manggis BPS,aktif
+Maluku Utara,Mango/mangosteen,Mangga,4422.319,,,Produksi mangga BPS,aktif
+Maluku Utara,Mango/mangosteen,Manggis,1144.412,,,Produksi manggis BPS,aktif
+Nusa Tenggara Barat,Mango/mangosteen,Mangga,151344.566,,,Produksi mangga BPS,aktif
+Nusa Tenggara Barat,Mango/mangosteen,Manggis,11339.813,,,Produksi manggis BPS,aktif
+Nusa Tenggara Timur,Mango/mangosteen,Mangga,65517.356999999996,,,Produksi mangga BPS,aktif
+Nusa Tenggara Timur,Mango/mangosteen,Manggis,20.067,,,Produksi manggis BPS,aktif
+Papua,Mango/mangosteen,Mangga,1455.71,,,Produksi mangga BPS,aktif
+Papua,Mango/mangosteen,Manggis,,,,Produksi manggis BPS,perlu_verifikasi
+Papua Barat,Mango/mangosteen,Mangga,5514.364,,,Produksi mangga BPS,aktif
+Papua Barat,Mango/mangosteen,Manggis,55.955,,,Produksi manggis BPS,aktif
+Papua Barat Daya,Mango/mangosteen,Mangga,425.49799999999993,,,Produksi mangga BPS,aktif
+Papua Barat Daya,Mango/mangosteen,Manggis,2.0,,,Produksi manggis BPS,aktif
+Papua Pegunungan,Mango/mangosteen,Mangga,0.9,,,Produksi mangga BPS,aktif
+Papua Pegunungan,Mango/mangosteen,Manggis,,,,Produksi manggis BPS,perlu_verifikasi
+Papua Selatan,Mango/mangosteen,Mangga,6.016,,,Produksi mangga BPS,aktif
+Papua Selatan,Mango/mangosteen,Manggis,,,,Produksi manggis BPS,perlu_verifikasi
+Papua Tengah,Mango/mangosteen,Mangga,452.64,,,Produksi mangga BPS,aktif
+Papua Tengah,Mango/mangosteen,Manggis,8.704,,,Produksi manggis BPS,aktif
+Riau,Mango/mangosteen,Mangga,12400.166000000001,,,Produksi mangga BPS,aktif
+Riau,Mango/mangosteen,Manggis,7263.668,,,Produksi manggis BPS,aktif
+Sulawesi Barat,Mango/mangosteen,Mangga,45789.669,,,Produksi mangga BPS,aktif
+Sulawesi Barat,Mango/mangosteen,Manggis,2891.6,,,Produksi manggis BPS,aktif
+Sulawesi Selatan,Mango/mangosteen,Mangga,107406.147,,,Produksi mangga BPS,aktif
+Sulawesi Selatan,Mango/mangosteen,Manggis,3983.5,,,Produksi manggis BPS,aktif
+Sulawesi Tengah,Mango/mangosteen,Mangga,15668.170000000002,,,Produksi mangga BPS,aktif
+Sulawesi Tengah,Mango/mangosteen,Manggis,2214.83,,,Produksi manggis BPS,aktif
+Sulawesi Tenggara,Mango/mangosteen,Mangga,15579.092999999999,,,Produksi mangga BPS,aktif
+Sulawesi Tenggara,Mango/mangosteen,Manggis,821.51,,,Produksi manggis BPS,aktif
+Sulawesi Utara,Mango/mangosteen,Mangga,14375.755,,,Produksi mangga BPS,aktif
+Sulawesi Utara,Mango/mangosteen,Manggis,2932.542,,,Produksi manggis BPS,aktif
+Sumatera Barat,Mango/mangosteen,Mangga,13553.783,,,Produksi mangga BPS,aktif
+Sumatera Barat,Mango/mangosteen,Manggis,24910.868,,,Produksi manggis BPS,aktif
+Sumatera Selatan,Mango/mangosteen,Mangga,25533.178,,,Produksi mangga BPS,aktif
+Sumatera Selatan,Mango/mangosteen,Manggis,5589.513,,,Produksi manggis BPS,aktif
+Sumatera Utara,Mango/mangosteen,Mangga,39874.547,,,Produksi mangga BPS,aktif
+Sumatera Utara,Mango/mangosteen,Manggis,20408.306,,,Produksi manggis BPS,aktif
+Aceh,Rice,Padi,1659966.28,301196.35,55.11,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Bali,Rice,Padi,635473.35,103803.93,61.22,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Banten,Rice,Padi,1550623.46,299090.79,51.84,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Bengkulu,Rice,Padi,272848.55,55775.09,48.92,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+DI Yogyakarta,Rice,Padi,452831.77,96976.13,46.7,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+DKI Jakarta,Rice,Padi,2306.54,498.31,46.29,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Gorontalo,Rice,Padi,234862.88,46952.15,50.02,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Jambi,Rice,Padi,281022.05,61625.68,45.6,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Jawa Barat,Rice,Padi,8626879.91,1475362.09,58.47,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Jawa Tengah,Rice,Padi,8891297.05,1554777.14,57.19,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Jawa Timur,Rice,Padi,9270435.29,1616985.05,57.33,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kalimantan Barat,Rice,Padi,764784.15,247207.72,30.94,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kalimantan Selatan,Rice,Padi,1029567.93,246112.42,41.83,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kalimantan Tengah,Rice,Padi,366146.82,111016.13,32.98,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kalimantan Timur,Rice,Padi,249642.9,63041.65,39.6,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kalimantan Utara,Rice,Padi,30079.77,8282.06,36.32,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kepulauan Bangka Belitung,Rice,Padi,77489.79,18202.56,42.57,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Kepulauan Riau,Rice,Padi,305.09,113.33,26.92,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Lampung,Rice,Padi,2791347.53,531715.12,52.5,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Maluku,Rice,Padi,91125.35,23947.35,38.05,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Maluku Utara,Rice,Padi,31232.95,9366.71,33.34,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Nusa Tenggara Barat,Rice,Padi,1453408.37,281717.84,51.59,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Nusa Tenggara Timur,Rice,Padi,707792.54,168727.24,41.95,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua,Rice,Padi,4609.95,1068.57,43.14,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua Barat,Rice,Padi,20729.15,5121.13,40.48,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua Barat Daya,Rice,Padi,988.64,363.87,27.17,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua Pegunungan,Rice,Padi,42.38,9.66,43.87,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua Selatan,Rice,Padi,217789.62,47168.57,46.17,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Papua Tengah,Rice,Padi,6072.38,1436.12,42.28,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Riau,Rice,Padi,222055.71,56421.96,39.36,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sulawesi Barat,Rice,Padi,318876.59,63181.59,50.47,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sulawesi Selatan,Rice,Padi,4818429.39,951308.6,50.65,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sulawesi Tengah,Rice,Padi,761936.39,172606.22,44.14,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sulawesi Tenggara,Rice,Padi,555836.08,129999.61,42.76,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sulawesi Utara,Rice,Padi,273134.94,59121.96,46.2,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sumatera Barat,Rice,Padi,1356467.93,295278.98,45.94,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sumatera Selatan,Rice,Padi,2909411.67,521092.21,55.83,Produksi padi sebagai proxy wilayah penghasil beras,aktif
+Sumatera Utara,Rice,Padi,2204875.51,419463.48,52.56,Produksi padi sebagai proxy wilayah penghasil beras,aktif

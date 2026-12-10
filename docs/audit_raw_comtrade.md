@@ -1,0 +1,7 @@
+- Data Comtrade berhasil diambil untuk tahun 2024, reporter Indonesia, 28 HS6, 20 partner target, dan flow ekspor-impor.
+- Data aktual mencakup 19 partner.
+- India (356) tidak ditemukan pada kedua flow.
+- HS6 400129 tidak ditemukan pada flow ekspor, tetapi tersedia pada flow impor.
+- Terdapat 3 baris dengan netWgt kosong.
+- Tidak ditemukan duplikasi berdasarkan kunci bisnis yang digunakan.
+- Nilai kosong dipertahankan sebagai NULL untuk penanganan pada tahap berikutnya.

@@ -1,0 +1,267 @@
+province_name,commodity_name,area_thousand_ha,production_thousand_ton,region_status,reference_year,source_name
+ACEH,Kakao,88.27,34.17,aktif,2024,BPS - Statistik Perkebunan 2024
+BALI,Kakao,13.4,4.87,aktif,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Kakao,7.6,2.12,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Kakao,4.26,2.36,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Kakao,4.9,2.03,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Kakao,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Kakao,12.81,1.54,aktif,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Kakao,1.93,0.69,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Kakao,5.09,0.71,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Kakao,4.26,1.31,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Kakao,35.73,10.56,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Kakao,4.02,0.6,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Kakao,0.32,0.05,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Kakao,3.15,1.6,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Kakao,7.83,1.03,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Kakao,2.74,0.79,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Kakao,0.5,0.29,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Kakao,0.03,0.01,aktif,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Kakao,76.39,48.11,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Kakao,23.99,8.59,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Kakao,22.15,7.38,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Kakao,7.56,2.59,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Kakao,60.87,21.08,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Kakao,29.64,8.0,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Kakao,5.39,0.24,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Kakao,4.36,0.76,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Kakao,0.03,0.0,perlu_verifikasi,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Kakao,0.09,0.01,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Kakao,3.18,0.82,aktif,2024,BPS - Statistik Perkebunan 2024
+RIAU,Kakao,3.4,0.84,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Kakao,140.96,67.14,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Kakao,179.35,80.52,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Kakao,267.32,125.2,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Kakao,205.12,98.02,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Kakao,16.51,5.62,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Kakao,61.84,34.58,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Kakao,9.04,4.4,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Kakao,53.44,38.47,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Karet,75.42,51.17,aktif,2024,BPS - Statistik Perkebunan 2024
+BALI,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Karet,11.82,5.77,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Karet,88.54,64.6,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Karet,0.06,0.01,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Karet,377.67,222.56,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Karet,37.38,21.17,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Karet,28.36,20.73,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Karet,18.9,16.27,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Karet,303.24,158.41,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Karet,184.42,127.96,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Karet,273.53,108.29,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Karet,73.64,53.49,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Karet,2.19,0.16,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Karet,37.03,26.04,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Karet,22.17,8.41,aktif,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Karet,134.3,84.83,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Karet,6.92,0.6,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Karet,8.73,4.82,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+RIAU,Karet,225.65,180.74,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Karet,8.38,3.77,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Karet,5.32,1.37,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Karet,0.79,0.22,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Karet,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Karet,114.58,99.67,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Karet,770.57,619.55,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Karet,339.73,251.52,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Kelapa,100.95,64.1,aktif,2024,BPS - Statistik Perkebunan 2024
+BALI,Kelapa,70.0,68.39,aktif,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Kelapa,74.61,45.83,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Kelapa,8.37,7.25,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Kelapa,37.87,50.08,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Kelapa,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Kelapa,72.06,66.7,aktif,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Kelapa,115.22,115.35,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Kelapa,146.27,88.14,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Kelapa,193.91,139.01,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Kelapa,212.75,194.14,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Kelapa,92.75,76.8,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Kelapa,36.16,24.01,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Kelapa,37.07,16.6,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Kelapa,18.95,9.82,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Kelapa,1.29,0.64,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Kelapa,7.69,4.55,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Kelapa,32.61,12.16,aktif,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Kelapa,91.09,83.76,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Kelapa,114.49,107.73,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Kelapa,204.42,212.09,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Kelapa,57.89,49.81,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Kelapa,118.87,62.15,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Kelapa,16.34,9.77,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Kelapa,5.54,2.02,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Kelapa,17.84,14.35,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Kelapa,0.1,0.02,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Kelapa,6.07,4.35,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Kelapa,3.42,1.2,aktif,2024,BPS - Statistik Perkebunan 2024
+RIAU,Kelapa,444.91,399.95,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Kelapa,42.73,36.72,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Kelapa,91.81,67.57,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Kelapa,219.47,199.64,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Kelapa,62.58,42.87,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Kelapa,269.66,270.3,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Kelapa,85.34,79.06,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Kelapa,68.15,61.65,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Kelapa,111.69,103.64,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Kelapa Sawit,483.25,1092.71,aktif,2024,BPS - Statistik Perkebunan 2024
+BALI,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Kelapa Sawit,18.2,32.84,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Kelapa Sawit,429.22,1298.17,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Kelapa Sawit,11.44,22.83,aktif,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Kelapa Sawit,956.45,2113.97,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Kelapa Sawit,15.85,46.75,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Kelapa Sawit,2209.64,4958.54,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Kelapa Sawit,480.2,1255.08,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Kelapa Sawit,2147.08,7458.14,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Kelapa Sawit,1441.49,3905.19,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Kelapa Sawit,234.1,611.14,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Kelapa Sawit,265.25,860.24,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Kelapa Sawit,7.2,24.19,aktif,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Kelapa Sawit,191.36,375.24,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Kelapa Sawit,10.14,22.33,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Kelapa Sawit,5.56,20.14,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Kelapa Sawit,42.17,130.55,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Kelapa Sawit,53.05,40.38,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Kelapa Sawit,32.37,43.44,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Kelapa Sawit,97.83,482.37,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Kelapa Sawit,9.43,47.98,aktif,2024,BPS - Statistik Perkebunan 2024
+RIAU,Kelapa Sawit,3371.42,9136.1,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Kelapa Sawit,146.59,366.68,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Kelapa Sawit,58.88,133.5,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Kelapa Sawit,141.98,384.2,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Kelapa Sawit,71.51,75.47,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Kelapa Sawit,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Kelapa Sawit,444.78,1410.64,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Kelapa Sawit,1285.22,3967.39,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Kelapa Sawit,1351.37,5120.02,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Kopi,113.1,74.13,aktif,2024,BPS - Statistik Perkebunan 2024
+BALI,Kopi,33.75,14.71,aktif,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Kopi,6.42,2.02,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Kopi,90.5,55.63,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Kopi,1.87,1.88,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Kopi,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Kopi,1.41,0.13,aktif,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Kopi,32.03,23.23,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Kopi,55.96,26.48,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Kopi,48.81,26.79,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Kopi,94.88,53.25,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Kopi,7.46,2.98,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Kopi,2.44,0.89,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Kopi,2.15,0.24,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Kopi,1.29,0.12,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Kopi,0.86,0.11,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Kopi,0.4,0.11,aktif,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Kopi,0.02,0.0,perlu_verifikasi,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Kopi,152.61,120.38,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Kopi,1.39,0.49,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Kopi,0.39,0.02,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Kopi,14.08,6.42,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Kopi,74.27,24.38,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Kopi,0.37,0.09,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Kopi,0.19,0.01,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Kopi,0.09,0.0,perlu_verifikasi,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Kopi,10.05,3.27,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Kopi,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Kopi,5.77,1.18,aktif,2024,BPS - Statistik Perkebunan 2024
+RIAU,Kopi,4.91,1.83,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Kopi,16.98,4.75,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Kopi,80.23,31.79,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Kopi,11.79,3.13,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Kopi,9.43,2.61,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Kopi,7.67,3.72,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Kopi,23.88,15.32,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Kopi,267.43,219.59,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Kopi,99.06,91.69,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BALI,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Tebu,0.99,3.22,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Tebu,9.83,53.89,aktif,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Tebu,15.23,55.17,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Tebu,55.95,250.07,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Tebu,239.54,1252.84,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Tebu,143.11,644.48,aktif,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Tebu,3.25,18.22,aktif,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Tebu,3.46,10.77,aktif,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+RIAU,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Tebu,7.49,22.56,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Tebu,2.83,15.41,aktif,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Tebu,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Tebu,32.77,124.37,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Tebu,6.37,14.52,aktif,2024,BPS - Statistik Perkebunan 2024
+ACEH,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BALI,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+BANTEN,Teh,0.04,0.01,aktif,2024,BPS - Statistik Perkebunan 2024
+BENGKULU,Teh,0.91,1.88,aktif,2024,BPS - Statistik Perkebunan 2024
+DI YOGYAKARTA,Teh,0.14,0.23,aktif,2024,BPS - Statistik Perkebunan 2024
+DKI JAKARTA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+GORONTALO,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+JAMBI,Teh,1.95,4.24,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA BARAT,Teh,77.26,80.24,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TENGAH,Teh,7.97,11.81,aktif,2024,BPS - Statistik Perkebunan 2024
+JAWA TIMUR,Teh,1.35,2.14,aktif,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN BARAT,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN SELATAN,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TENGAH,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN TIMUR,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KALIMANTAN UTARA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KEP. BANGKA BELITUNG,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+KEP. RIAU,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+LAMPUNG,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+MALUKU,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+MALUKU UTARA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA BARAT,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+NUSA TENGGARA TIMUR,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA BARAT DAYA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA PEGUNUNGAN,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA SELATAN,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+PAPUA TENGAH,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+RIAU,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI BARAT,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI SELATAN,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGAH,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI TENGGARA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SULAWESI UTARA,Teh,0.0,0.0,nol_pada_kedua_indikator,2024,BPS - Statistik Perkebunan 2024
+SUMATERA BARAT,Teh,2.88,5.6,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA SELATAN,Teh,1.52,2.62,aktif,2024,BPS - Statistik Perkebunan 2024
+SUMATERA UTARA,Teh,3.52,10.14,aktif,2024,BPS - Statistik Perkebunan 2024

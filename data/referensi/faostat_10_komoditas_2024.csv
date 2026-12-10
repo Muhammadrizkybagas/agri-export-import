@@ -1,0 +1,31 @@
+﻿Area Code,Area Code (M49),Area,Item Code,Item Code (CPC),Item,Element Code,Element,Year,Unit,Value,Flag,Note,commodity_lite
+101,'360,Indonesia,698,'01656,"Cloves (whole stems), raw",5312,Area harvested,2024,ha,576195.0,A,,Cloves
+101,'360,Indonesia,698,'01656,"Cloves (whole stems), raw",5412,Yield,2024,kg/ha,256.8,A,,Cloves
+101,'360,Indonesia,698,'01656,"Cloves (whole stems), raw",5510,Production,2024,t,147953.0,A,,Cloves
+101,'360,Indonesia,661,'01640,Cocoa beans,5312,Area harvested,2024,ha,1386749.0,A,,Cocoa
+101,'360,Indonesia,661,'01640,Cocoa beans,5412,Yield,2024,kg/ha,456.2,A,,Cocoa
+101,'360,Indonesia,661,'01640,Cocoa beans,5510,Production,2024,t,632702.0,A,,Cocoa
+101,'360,Indonesia,656,'01610,"Coffee, green",5312,Area harvested,2024,ha,1269354.0,A,,Coffee
+101,'360,Indonesia,656,'01610,"Coffee, green",5412,Yield,2024,kg/ha,636.2,A,,Coffee
+101,'360,Indonesia,656,'01610,"Coffee, green",5510,Production,2024,t,807578.0,A,,Coffee
+101,'360,Indonesia,571,'01316,"Mangoes, guavas and mangosteens",5312,Area harvested,2024,ha,289744.0,I,,Mango/mangosteen
+101,'360,Indonesia,571,'01316,"Mangoes, guavas and mangosteens",5412,Yield,2024,kg/ha,14276.8,E,,Mango/mangosteen
+101,'360,Indonesia,571,'01316,"Mangoes, guavas and mangosteens",5510,Production,2024,t,4136617.06,A,,Mango/mangosteen
+101,'360,Indonesia,836,'01950.01,Natural rubber in primary forms,5312,Area harvested,2024,ha,3149277.0,A,,Natural rubber
+101,'360,Indonesia,836,'01950.01,Natural rubber in primary forms,5412,Yield,2024,kg/ha,718.3,A,,Natural rubber
+101,'360,Indonesia,836,'01950.01,Natural rubber in primary forms,5510,Production,2024,t,2262088.0,A,,Natural rubber
+101,'360,Indonesia,254,'01491.01,Oil palm fruit,5312,Area harvested,2024,ha,14320000.0,X,Unofficial figure,Palm oil
+101,'360,Indonesia,254,'01491.01,Oil palm fruit,5412,Yield,2024,kg/ha,16969.3,E,,Palm oil
+101,'360,Indonesia,254,'01491.01,Oil palm fruit,5510,Production,2024,t,243000000.0,E,,Palm oil
+101,'360,Indonesia,687,'01651,"Pepper (Piper spp.), raw",5312,Area harvested,2024,ha,163629.0,A,,Pepper
+101,'360,Indonesia,687,'01651,"Pepper (Piper spp.), raw",5412,Yield,2024,kg/ha,382.7,A,,Pepper
+101,'360,Indonesia,687,'01651,"Pepper (Piper spp.), raw",5510,Production,2024,t,62625.0,A,,Pepper
+101,'360,Indonesia,27,'0113,Rice,5312,Area harvested,2024,ha,10046135.0,A,,Rice
+101,'360,Indonesia,27,'0113,Rice,5412,Yield,2024,kg/ha,5289.9,A,,Rice
+101,'360,Indonesia,27,'0113,Rice,5510,Production,2024,t,53142727.0,A,,Rice
+101,'360,Indonesia,667,'01620,Tea leaves,5312,Area harvested,2024,ha,103605.0,A,,Tea
+101,'360,Indonesia,667,'01620,Tea leaves,5412,Yield,2024,kg/ha,6351.0,E,,Tea
+101,'360,Indonesia,667,'01620,Tea leaves,5510,Production,2024,t,658000.0,E,,Tea
+101,'360,Indonesia,692,'01658,"Vanilla, raw",5312,Area harvested,2024,ha,9525.0,A,,Vanilla
+101,'360,Indonesia,692,'01658,"Vanilla, raw",5412,Yield,2024,kg/ha,160.2,A,,Vanilla
+101,'360,Indonesia,692,'01658,"Vanilla, raw",5510,Production,2024,t,1526.0,A,,Vanilla

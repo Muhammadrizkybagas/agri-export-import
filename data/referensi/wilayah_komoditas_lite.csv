@@ -1,0 +1,135 @@
+province_name,commodity_bps,area_thousand_ha,production_thousand_ton,region_status,reference_year,source_name,commodity_lite
+ACEH,Kakao,88.27,34.17,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+BALI,Kakao,13.4,4.87,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+BANTEN,Kakao,7.6,2.12,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+BENGKULU,Kakao,4.26,2.36,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+DI YOGYAKARTA,Kakao,4.9,2.03,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+GORONTALO,Kakao,12.81,1.54,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+JAMBI,Kakao,1.93,0.69,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+JAWA BARAT,Kakao,5.09,0.71,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+JAWA TENGAH,Kakao,4.26,1.31,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+JAWA TIMUR,Kakao,35.73,10.56,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KALIMANTAN BARAT,Kakao,4.02,0.6,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KALIMANTAN SELATAN,Kakao,0.32,0.05,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KALIMANTAN TENGAH,Kakao,3.15,1.6,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KALIMANTAN TIMUR,Kakao,7.83,1.03,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KALIMANTAN UTARA,Kakao,2.74,0.79,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KEP. BANGKA BELITUNG,Kakao,0.5,0.29,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+KEP. RIAU,Kakao,0.03,0.01,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+LAMPUNG,Kakao,76.39,48.11,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+MALUKU,Kakao,23.99,8.59,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+MALUKU UTARA,Kakao,22.15,7.38,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+NUSA TENGGARA BARAT,Kakao,7.56,2.59,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+NUSA TENGGARA TIMUR,Kakao,60.87,21.08,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+PAPUA,Kakao,29.64,8.0,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+PAPUA BARAT,Kakao,5.39,0.24,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+PAPUA BARAT DAYA,Kakao,4.36,0.76,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+PAPUA SELATAN,Kakao,0.09,0.01,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+PAPUA TENGAH,Kakao,3.18,0.82,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+RIAU,Kakao,3.4,0.84,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SULAWESI BARAT,Kakao,140.96,67.14,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SULAWESI SELATAN,Kakao,179.35,80.52,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SULAWESI TENGAH,Kakao,267.32,125.2,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SULAWESI TENGGARA,Kakao,205.12,98.02,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SULAWESI UTARA,Kakao,16.51,5.62,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SUMATERA BARAT,Kakao,61.84,34.58,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SUMATERA SELATAN,Kakao,9.04,4.4,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+SUMATERA UTARA,Kakao,53.44,38.47,aktif,2024,BPS - Statistik Perkebunan 2024,Cocoa
+ACEH,Kopi,113.1,74.13,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+BALI,Kopi,33.75,14.71,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+BANTEN,Kopi,6.42,2.02,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+BENGKULU,Kopi,90.5,55.63,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+DI YOGYAKARTA,Kopi,1.87,1.88,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+GORONTALO,Kopi,1.41,0.13,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+JAMBI,Kopi,32.03,23.23,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+JAWA BARAT,Kopi,55.96,26.48,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+JAWA TENGAH,Kopi,48.81,26.79,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+JAWA TIMUR,Kopi,94.88,53.25,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KALIMANTAN BARAT,Kopi,7.46,2.98,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KALIMANTAN SELATAN,Kopi,2.44,0.89,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KALIMANTAN TENGAH,Kopi,2.15,0.24,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KALIMANTAN TIMUR,Kopi,1.29,0.12,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KALIMANTAN UTARA,Kopi,0.86,0.11,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+KEP. BANGKA BELITUNG,Kopi,0.4,0.11,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+LAMPUNG,Kopi,152.61,120.38,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+MALUKU,Kopi,1.39,0.49,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+MALUKU UTARA,Kopi,0.39,0.02,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+NUSA TENGGARA BARAT,Kopi,14.08,6.42,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+NUSA TENGGARA TIMUR,Kopi,74.27,24.38,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+PAPUA,Kopi,0.37,0.09,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+PAPUA BARAT,Kopi,0.19,0.01,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+PAPUA PEGUNUNGAN,Kopi,10.05,3.27,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+PAPUA TENGAH,Kopi,5.77,1.18,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+RIAU,Kopi,4.91,1.83,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SULAWESI BARAT,Kopi,16.98,4.75,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SULAWESI SELATAN,Kopi,80.23,31.79,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SULAWESI TENGAH,Kopi,11.79,3.13,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SULAWESI TENGGARA,Kopi,9.43,2.61,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SULAWESI UTARA,Kopi,7.67,3.72,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SUMATERA BARAT,Kopi,23.88,15.32,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SUMATERA SELATAN,Kopi,267.43,219.59,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+SUMATERA UTARA,Kopi,99.06,91.69,aktif,2024,BPS - Statistik Perkebunan 2024,Coffee
+ACEH,Karet,75.42,51.17,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+BANTEN,Karet,11.82,5.77,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+BENGKULU,Karet,88.54,64.6,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+DI YOGYAKARTA,Karet,0.06,0.01,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+JAMBI,Karet,377.67,222.56,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+JAWA BARAT,Karet,37.38,21.17,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+JAWA TENGAH,Karet,28.36,20.73,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+JAWA TIMUR,Karet,18.9,16.27,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KALIMANTAN BARAT,Karet,303.24,158.41,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KALIMANTAN SELATAN,Karet,184.42,127.96,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KALIMANTAN TENGAH,Karet,273.53,108.29,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KALIMANTAN TIMUR,Karet,73.64,53.49,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KALIMANTAN UTARA,Karet,2.19,0.16,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KEP. BANGKA BELITUNG,Karet,37.03,26.04,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+KEP. RIAU,Karet,22.17,8.41,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+LAMPUNG,Karet,134.3,84.83,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+MALUKU,Karet,6.92,0.6,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+PAPUA SELATAN,Karet,8.73,4.82,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+RIAU,Karet,225.65,180.74,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SULAWESI SELATAN,Karet,8.38,3.77,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SULAWESI TENGAH,Karet,5.32,1.37,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SULAWESI TENGGARA,Karet,0.79,0.22,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SUMATERA BARAT,Karet,114.58,99.67,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SUMATERA SELATAN,Karet,770.57,619.55,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+SUMATERA UTARA,Karet,339.73,251.52,aktif,2024,BPS - Statistik Perkebunan 2024,Natural rubber
+ACEH,Kelapa Sawit,483.25,1092.71,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+BANTEN,Kelapa Sawit,18.2,32.84,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+BENGKULU,Kelapa Sawit,429.22,1298.17,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+GORONTALO,Kelapa Sawit,11.44,22.83,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+JAMBI,Kelapa Sawit,956.45,2113.97,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+JAWA BARAT,Kelapa Sawit,15.85,46.75,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KALIMANTAN BARAT,Kelapa Sawit,2209.64,4958.54,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KALIMANTAN SELATAN,Kelapa Sawit,480.2,1255.08,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KALIMANTAN TENGAH,Kelapa Sawit,2147.08,7458.14,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KALIMANTAN TIMUR,Kelapa Sawit,1441.49,3905.19,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KALIMANTAN UTARA,Kelapa Sawit,234.1,611.14,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KEP. BANGKA BELITUNG,Kelapa Sawit,265.25,860.24,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+KEP. RIAU,Kelapa Sawit,7.2,24.19,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+LAMPUNG,Kelapa Sawit,191.36,375.24,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+MALUKU,Kelapa Sawit,10.14,22.33,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+MALUKU UTARA,Kelapa Sawit,5.56,20.14,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+PAPUA,Kelapa Sawit,42.17,130.55,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+PAPUA BARAT,Kelapa Sawit,53.05,40.38,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+PAPUA BARAT DAYA,Kelapa Sawit,32.37,43.44,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+PAPUA SELATAN,Kelapa Sawit,97.83,482.37,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+PAPUA TENGAH,Kelapa Sawit,9.43,47.98,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+RIAU,Kelapa Sawit,3371.42,9136.1,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SULAWESI BARAT,Kelapa Sawit,146.59,366.68,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SULAWESI SELATAN,Kelapa Sawit,58.88,133.5,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SULAWESI TENGAH,Kelapa Sawit,141.98,384.2,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SULAWESI TENGGARA,Kelapa Sawit,71.51,75.47,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SUMATERA BARAT,Kelapa Sawit,444.78,1410.64,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SUMATERA SELATAN,Kelapa Sawit,1285.22,3967.39,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+SUMATERA UTARA,Kelapa Sawit,1351.37,5120.02,aktif,2024,BPS - Statistik Perkebunan 2024,Palm oil
+BANTEN,Teh,0.04,0.01,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+BENGKULU,Teh,0.91,1.88,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+DI YOGYAKARTA,Teh,0.14,0.23,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+JAMBI,Teh,1.95,4.24,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+JAWA BARAT,Teh,77.26,80.24,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+JAWA TENGAH,Teh,7.97,11.81,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+JAWA TIMUR,Teh,1.35,2.14,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+SUMATERA BARAT,Teh,2.88,5.6,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+SUMATERA SELATAN,Teh,1.52,2.62,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
+SUMATERA UTARA,Teh,3.52,10.14,aktif,2024,BPS - Statistik Perkebunan 2024,Tea
