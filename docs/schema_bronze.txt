@@ -1,0 +1,161 @@
+======================================================================
+DATASET: Transaksi Petani
+======================================================================
+Jumlah Baris : 9,900
+Jumlah Kolom : 18
+
+DAFTAR KOLOM DAN TIPE DATA:
+transaction_id                           | string          | Nullable: True
+farmer_id                                | string          | Nullable: True
+transaction_date                         | date            | Nullable: True
+province_name                            | string          | Nullable: True
+commodity_lite                           | string          | Nullable: True
+hs6_code                                 | string          | Nullable: True
+hs_description                           | string          | Nullable: True
+grade                                    | string          | Nullable: True
+quantity_kg                              | double          | Nullable: True
+world_price_usd_per_kg                   | double          | Nullable: True
+usd_idr                                  | double          | Nullable: True
+marketing_spread                         | double          | Nullable: True
+grade_multiplier                         | double          | Nullable: True
+farmer_price_idr_per_kg                  | double          | Nullable: True
+total_value_idr                          | double          | Nullable: True
+price_source                             | string          | Nullable: True
+area_thousand_ha                         | double          | Nullable: True
+production_thousand_ton                  | double          | Nullable: True
+
+======================================================================
+DATASET: Harga Petani Harian
+======================================================================
+Jumlah Baris : 320,616
+Jumlah Kolom : 18
+
+DAFTAR KOLOM DAN TIPE DATA:
+date                                     | date            | Nullable: True
+region_name                              | string          | Nullable: True
+region_level                             | string          | Nullable: True
+commodity_name                           | string          | Nullable: True
+grade                                    | string          | Nullable: True
+area_thousand_ha                         | double          | Nullable: True
+production_thousand_ton                  | double          | Nullable: True
+region_status                            | string          | Nullable: True
+world_price_usd_per_kg                   | double          | Nullable: True
+usd_idr                                  | double          | Nullable: True
+marketing_spread                         | double          | Nullable: True
+grade_multiplier                         | double          | Nullable: True
+farmer_price_idr_per_kg                  | double          | Nullable: True
+price_source                             | string          | Nullable: True
+price_method                             | string          | Nullable: True
+price_frequency                          | string          | Nullable: True
+reference_year                           | int             | Nullable: True
+source_name                              | string          | Nullable: True
+
+======================================================================
+DATASET: Comtrade Ekspor
+======================================================================
+Jumlah Baris : 296
+Jumlah Kolom : 47
+
+DAFTAR KOLOM DAN TIPE DATA:
+typeCode                                 | string          | Nullable: True
+freqCode                                 | string          | Nullable: True
+refPeriodId                              | bigint          | Nullable: True
+refYear                                  | bigint          | Nullable: True
+refMonth                                 | bigint          | Nullable: True
+period                                   | string          | Nullable: True
+reporterCode                             | bigint          | Nullable: True
+reporterISO                              | string          | Nullable: True
+reporterDesc                             | string          | Nullable: True
+flowCode                                 | string          | Nullable: True
+flowDesc                                 | string          | Nullable: True
+partnerCode                              | bigint          | Nullable: True
+partnerISO                               | string          | Nullable: True
+partnerDesc                              | string          | Nullable: True
+partner2Code                             | bigint          | Nullable: True
+partner2ISO                              | string          | Nullable: True
+partner2Desc                             | string          | Nullable: True
+classificationCode                       | string          | Nullable: True
+classificationSearchCode                 | string          | Nullable: True
+isOriginalClassification                 | boolean         | Nullable: True
+cmdCode                                  | string          | Nullable: True
+cmdDesc                                  | string          | Nullable: True
+aggrLevel                                | bigint          | Nullable: True
+isLeaf                                   | boolean         | Nullable: True
+customsCode                              | string          | Nullable: True
+customsDesc                              | string          | Nullable: True
+mosCode                                  | string          | Nullable: True
+motCode                                  | bigint          | Nullable: True
+motDesc                                  | string          | Nullable: True
+qtyUnitCode                              | bigint          | Nullable: True
+qtyUnitAbbr                              | string          | Nullable: True
+qty                                      | double          | Nullable: True
+isQtyEstimated                           | boolean         | Nullable: True
+altQtyUnitCode                           | bigint          | Nullable: True
+altQtyUnitAbbr                           | string          | Nullable: True
+altQty                                   | double          | Nullable: True
+isAltQtyEstimated                        | boolean         | Nullable: True
+netWgt                                   | double          | Nullable: True
+isNetWgtEstimated                        | boolean         | Nullable: True
+grossWgt                                 | double          | Nullable: True
+isGrossWgtEstimated                      | boolean         | Nullable: True
+cifvalue                                 | int             | Nullable: True
+fobvalue                                 | double          | Nullable: True
+primaryValue                             | double          | Nullable: True
+legacyEstimationFlag                     | bigint          | Nullable: True
+isReported                               | boolean         | Nullable: True
+isAggregate                              | boolean         | Nullable: True
+
+======================================================================
+DATASET: Comtrade Impor
+======================================================================
+Jumlah Baris : 243
+Jumlah Kolom : 47
+
+DAFTAR KOLOM DAN TIPE DATA:
+typeCode                                 | string          | Nullable: True
+freqCode                                 | string          | Nullable: True
+refPeriodId                              | bigint          | Nullable: True
+refYear                                  | bigint          | Nullable: True
+refMonth                                 | bigint          | Nullable: True
+period                                   | string          | Nullable: True
+reporterCode                             | bigint          | Nullable: True
+reporterISO                              | string          | Nullable: True
+reporterDesc                             | string          | Nullable: True
+flowCode                                 | string          | Nullable: True
+flowDesc                                 | string          | Nullable: True
+partnerCode                              | bigint          | Nullable: True
+partnerISO                               | string          | Nullable: True
+partnerDesc                              | string          | Nullable: True
+partner2Code                             | bigint          | Nullable: True
+partner2ISO                              | string          | Nullable: True
+partner2Desc                             | string          | Nullable: True
+classificationCode                       | string          | Nullable: True
+classificationSearchCode                 | string          | Nullable: True
+isOriginalClassification                 | boolean         | Nullable: True
+cmdCode                                  | string          | Nullable: True
+cmdDesc                                  | string          | Nullable: True
+aggrLevel                                | bigint          | Nullable: True
+isLeaf                                   | boolean         | Nullable: True
+customsCode                              | string          | Nullable: True
+customsDesc                              | string          | Nullable: True
+mosCode                                  | string          | Nullable: True
+motCode                                  | bigint          | Nullable: True
+motDesc                                  | string          | Nullable: True
+qtyUnitCode                              | bigint          | Nullable: True
+qtyUnitAbbr                              | string          | Nullable: True
+qty                                      | double          | Nullable: True
+isQtyEstimated                           | boolean         | Nullable: True
+altQtyUnitCode                           | bigint          | Nullable: True
+altQtyUnitAbbr                           | string          | Nullable: True
+altQty                                   | double          | Nullable: True
+isAltQtyEstimated                        | boolean         | Nullable: True
+netWgt                                   | double          | Nullable: True
+isNetWgtEstimated                        | boolean         | Nullable: True
+grossWgt                                 | double          | Nullable: True
+isGrossWgtEstimated                      | boolean         | Nullable: True
+cifvalue                                 | double          | Nullable: True
+fobvalue                                 | int             | Nullable: True
+primaryValue                             | double          | Nullable: True
+legacyEstimationFlag                     | bigint          | Nullable: True
+isReported                               | boolean         | Nullable: True
+isAggregate                              | boolean         | Nullable: True
