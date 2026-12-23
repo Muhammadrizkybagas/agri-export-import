@@ -188,13 +188,187 @@ def ambil_data(flow):
     print("File:", output_file)
 
 
-# 5. MENJALANKAN PIPELINE
 
+
+# 6. PENGAMBILAN DATA CERMIN: IMPOR MENURUT LAPORAN NEGARA MITRA
+# Definisi sesuai R1.2:
+# ekspor Indonesia (reporter 360, flow X) dibandingkan dengan
+# impor negara mitra (reporter negara mitra, partner 360, flow M).
+
+FILE_NEGARA_MITRA = PROJECT_DIR / "data/referensi/negara_mitra.csv"
+MIRROR_DIR = OUTPUT_DIR / "mirror_import_partner"
+MIRROR_DIR.mkdir(parents=True, exist_ok=True)
+
+df_negara = pd.read_csv(
+    FILE_NEGARA_MITRA,
+    dtype={"partner_code": str}
+)
+
+kolom_wajib = {"country_name", "partner_code"}
+if not kolom_wajib.issubset(df_negara.columns):
+    raise ValueError(
+        "negara_mitra.csv harus memiliki kolom country_name dan partner_code."
+    )
+
+df_negara = df_negara.dropna(subset=["partner_code"]).copy()
+df_negara["partner_code"] = (
+    df_negara["partner_code"].astype(str).str.replace(r"\\.0$", "", regex=True)
+)
+df_negara = df_negara.drop_duplicates(subset=["partner_code"])
+
+def ambil_impor_mitra():
+    seluruh_data = []
+    status_pengambilan = []
+
+    print("\\n" + "=" * 65)
+    print("MENGAMBIL DATA CERMIN: IMPOR YANG DILAPORKAN NEGARA MITRA")
+    print("=" * 65)
+    print("Jumlah negara mitra:", len(df_negara))
+    print("Partner yang diminta:", "Indonesia (360)")
+    print("Flow:", "Import (M)")
+
+    for _, negara in df_negara.iterrows():
+        nama_negara = str(negara["country_name"])
+        kode_negara = str(negara["partner_code"])
+
+        for tahun in TAHUN:
+            file_tahunan = MIRROR_DIR / (
+                f"comtrade_mirror_import_reporter_{kode_negara}_{tahun}.parquet"
+            )
+
+            try:
+                if file_tahunan.exists():
+                    df_tahun = pd.read_parquet(file_tahunan)
+                    sumber = "CACHE"
+                else:
+                    print(
+                        f"\\n[{tahun}] {nama_negara} "
+                        f"(reporter={kode_negara}) -> impor dari Indonesia"
+                    )
+
+                    df_tahun = comtradeapicall.getFinalData(
+                        subscription_key=API_KEY,
+                        typeCode="C",
+                        freqCode="A",
+                        clCode="HS",
+                        period=str(tahun),
+                        reporterCode=kode_negara,
+                        cmdCode=",".join(hs6_codes),
+                        flowCode="M",
+                        partnerCode="360",
+                        partner2Code=None,
+                        customsCode=None,
+                        motCode=None,
+                        maxRecords=MAX_RECORDS,
+                        format_output="JSON",
+                        aggregateBy=None,
+                        breakdownMode="classic",
+                        countOnly=None,
+                        includeDesc=True
+                    )
+
+                    if df_tahun is None or df_tahun.empty:
+                        status_pengambilan.append({
+                            "country_name": nama_negara,
+                            "reporter_code": kode_negara,
+                            "year": tahun,
+                            "status": "KOSONG",
+                            "row_count": 0,
+                            "message": ""
+                        })
+                        print("  Tidak ada data.")
+                        time.sleep(JEDA_API)
+                        continue
+
+                    if "cmdCode" in df_tahun.columns:
+                        df_tahun["cmdCode"] = (
+                            df_tahun["cmdCode"].astype(str).str.zfill(6)
+                        )
+
+                    df_tahun.to_parquet(file_tahunan, index=False)
+                    sumber = "API"
+                    time.sleep(JEDA_API)
+
+                if "refYear" in df_tahun.columns:
+                    df_tahun["refYear"] = pd.to_numeric(
+                        df_tahun["refYear"], errors="coerce"
+                    ).astype("Int64")
+
+                seluruh_data.append(df_tahun)
+
+                status_pengambilan.append({
+                    "country_name": nama_negara,
+                    "reporter_code": kode_negara,
+                    "year": tahun,
+                    "status": "BERHASIL",
+                    "row_count": len(df_tahun),
+                    "message": sumber
+                })
+                print(f"  {sumber}: {len(df_tahun):,} baris")
+
+            except Exception as e:
+                pesan = str(e)
+                status_pengambilan.append({
+                    "country_name": nama_negara,
+                    "reporter_code": kode_negara,
+                    "year": tahun,
+                    "status": "GAGAL",
+                    "row_count": 0,
+                    "message": pesan[:500]
+                })
+                print(f"  GAGAL: {pesan}")
+
+    # Simpan log agar negara/tahun yang gagal dapat ditelusuri dan diulang.
+    df_status = pd.DataFrame(status_pengambilan)
+    file_status = OUTPUT_DIR / "status_pengambilan_mirror.csv"
+    df_status.to_csv(file_status, index=False)
+
+    if seluruh_data:
+        df_final = pd.concat(seluruh_data, ignore_index=True)
+
+        if "refYear" in df_final.columns:
+            df_final["refYear"] = pd.to_numeric(
+                df_final["refYear"], errors="coerce"
+            ).astype("Int64")
+
+        file_gabungan = OUTPUT_DIR / "comtrade_mirror_import_partner.parquet"
+        df_final.to_parquet(file_gabungan, index=False)
+
+        print("\\nDATA IMPOR MITRA SELESAI DIGABUNGKAN")
+        print("Jumlah baris:", f"{len(df_final):,}")
+        print("Jumlah reporter mitra:", df_final["reporterCode"].nunique()
+              if "reporterCode" in df_final.columns else "kolom tidak tersedia")
+        print("Jumlah HS6:", df_final["cmdCode"].nunique()
+              if "cmdCode" in df_final.columns else "kolom tidak tersedia")
+        print("File:", file_gabungan)
+    else:
+        print("\\nBelum ada data impor mitra yang berhasil diambil.")
+
+    gagal = int((df_status["status"] == "GAGAL").sum()) if not df_status.empty else 0
+    kosong = int((df_status["status"] == "KOSONG").sum()) if not df_status.empty else 0
+    berhasil = int((df_status["status"] == "BERHASIL").sum()) if not df_status.empty else 0
+
+    print("\\nRINGKASAN STATUS PENGAMBILAN")
+    print("Berhasil:", berhasil)
+    print("Kosong:", kosong)
+    print("Gagal:", gagal)
+    print("Log:", file_status)
+
+    if gagal:
+        print(
+            "PERHATIAN: masih ada kombinasi negara-tahun yang gagal. "
+            "Periksa status_pengambilan_mirror.csv sebelum membangun tabel cermin."
+        )
+
+
+# 7. MENJALANKAN PIPELINE
+# Pengambilan data Indonesia yang sudah ada tetap dipertahankan.
 for i, flow in enumerate(FLOWS):
-
     ambil_data(flow)
-
     if i < len(FLOWS) - 1:
         time.sleep(JEDA_API)
 
-print("\nPipeline Comtrade selesai.")
+# Tambahan pengambilan impor yang dilaporkan oleh negara mitra.
+ambil_impor_mitra()
+
+print("\\nPipeline Comtrade Indonesia + data cermin selesai.")
